@@ -21,7 +21,7 @@ tags = ["ecology", "how to", "native plants", "resources", "Resources", "seed co
 
 **Bring seeds from plants that grow in our ecoregion.**Easthampton is in****[**Ecoregion 59**](https://upload.wikimedia.org/wikipedia/commons/1/15/New_England_Level_IV_ecoregions.pdf), covering most of southern New England. Why does this matter? Many common plants marketed as “natives” are actually from elsewhere in the US, and are different species than our New England natives. They don’t naturally grow here and they don’t actually  support other species, like our local pollinators, that co-evolved in this ecoregion. Other common “native” plants are actually [cultivars](https://grownative.org/learn/natives-cultivars-and-nativars/)that offer fewer resources for pollinators.
 
-<figure class="wp-block-image alignfull size-large"><img alt="" class="wp-image-170" src="https://i0.wp.com/easthamptonbees.org/wp-content/uploads/2025/10/ecoregion-map.jpg?fit=1024%2C417&amp;ssl=1"/><figcaption class="wp-element-caption"><em>Via </em><a href="https://www.northeastseedcollective.com/about-us-1"><em>The Northeast Seed Collective</em></a></figcaption></figure>
+<figure class="wp-block-image alignfull size-large"><img alt="" class="wp-image-170" src="https://images.easthamptonbees.org/images/ecoregion-map.jpg"/><figcaption class="wp-element-caption"><em>Via </em><a href="https://www.northeastseedcollective.com/about-us-1"><em>The Northeast Seed Collective</em></a></figcaption></figure>
 
 ## **How do I collect seeds? What do I do after I collect them?**
 

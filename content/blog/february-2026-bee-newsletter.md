@@ -23,7 +23,7 @@ March 7th, 2026, 11am-2pm (drop in anytime)
 
 Easthampton Library Annex, 52 Main Street
 
-<figure class="wp-block-image size-large"><img alt="" class="wp-image-191" src="https://i0.wp.com/easthamptonbees.org/wp-content/uploads/2026/02/3-7Final.png.png?fit=819%2C1024&amp;ssl=1"/></figure>
+<figure class="wp-block-image size-large"><img alt="" class="wp-image-191" src="https://images.easthamptonbees.org/images/3-7final.png"/></figure>
 
 Interested in adopting solar PV, heat pumps, or an electric vehicle? Come chat with community members who have already taken the leap to embrace these green energy technologies! From 11am-2pm on March 7th, the Library Annex will host a drop in event for community members to ask questions and listen to the experiences of their peers as it relates to personal adoption of solar PV, heat pumps, and electric vehicles. Come prepared with questions or a willingness to listen as fellow community members share honest testimonies about the benefits and challenges of electrification. **Representatives from the Easthampton BEES Committee will host a winter seed sowing activity and will be available to answer questions and facilitate discussion regarding the transition of ecologically harmful lawns to native, pollinator-friendly alternatives.**
 
@@ -33,7 +33,7 @@ Interested in adopting solar PV, heat pumps, or an electric vehicle? Come chat w
 
 In spring 2026, we plan to host a community planting day. We need your help! Please [sign up for our volunteer list](https://gaggle.email/join/easthampton-bees-volunteer@gaggle.email) to stay in the loop. Following installation, we will be recruiting volunteers to help with maintenance until the garden is fully established. We can’t wait to get started and will share more about the planting day soon!
 
-<figure class="wp-block-image size-large"><img alt="" class="wp-image-196" src="https://i0.wp.com/easthamptonbees.org/wp-content/uploads/2026/02/20251104_111608-1-scaled.jpg?fit=1024%2C768&amp;ssl=1"/><figcaption class="wp-element-caption">BEES Committee members and Easthampton's Sustainability Coordinator Sophie Protano conducting a site visit to the proposed garden location, between Eastworks and Lower Mill Pond, in November 2025.</figcaption></figure>
+<figure class="wp-block-image size-large"><img alt="" class="wp-image-196" src="https://images.easthamptonbees.org/images/20251104_111608-1-scaled.jpg"/><figcaption class="wp-element-caption">BEES Committee members and Easthampton's Sustainability Coordinator Sophie Protano conducting a site visit to the proposed garden location, between Eastworks and Lower Mill Pond, in November 2025.</figcaption></figure>
 
 More about the garden: In order to improve the habitat and resources that key native pollinators need to thrive, **the garden will be planted exclusively with species that are native to our ecoregion, appropriate to the site conditions, and support specialist pollinators who require specific plant species to support their life cycles.** Mayor Derby is a signatory to the National Wildlife Foundation’s [Mayor’s Monarch Pledge](https://www.nwf.org/MayorsMonarchPledge); to meet the pledge’s commitments, the plant list will include particular emphasis on diverse varieties of native milkweeds and educational signage will highlight the unique ecological benefits of monarch butterflies. Special thanks to Sustainability Coordinator Sophie Protano and the Department of Public Works, as well as the Girl Scouts, for supporting this project.
 

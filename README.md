@@ -19,9 +19,8 @@ pushing auto-deploys** — Cloudflare's git integration (Workers Builds)
 watches this repo's `main` branch directly and rebuilds/publishes on every
 push (confirmed against the Cloudflare dashboard's Deployments tab). No
 local `wrangler` command is needed for a normal publish - just get the
-change onto `main`. Staging URL is not the real `easthamptonbees.org` domain
-yet — that stays on the existing WordPress site until there's a real
-cutover decision.
+change onto `main`. The site is served at `easthamptonbees.org`; images are
+served from `images.easthamptonbees.org` (a Cloudflare R2 bucket).
 
 # Structure
 
@@ -45,18 +44,10 @@ cutover decision.
 
 # Known rough-pass gaps
 
-- Images still point at the original `easthamptonbees.org` / WordPress-CDN
-  URLs rather than local `static/` files - fine while the WordPress site
-  stays up, needs a real download-and-relink pass before that site goes away.
-  A few (in `content/blog/september-coffee-and-invasive-removal.md`) point at
-  a `wzn.bla.mybluehost.me` *staging* domain specifically - those may not
-  stay reachable at all.
-- The WordPress export's Resources, Events, and Contact pages were dropped
-  entirely - they were unedited WordPress/theme starter placeholder content
-  (fake address, `hi@example.com`, stock photos, `href="#"` buttons), not
-  real material. Contact info and a real Resources page still need writing.
-  About and Home also had similar generic filler stripped out (a boilerplate
-  "Ways to Get Involved"/"Key Initiatives" block, a stock-photo gallery) -
-  only the real, specific text was kept.
+- The WordPress export's Resources, Events, and Contact pages were unedited
+  theme starter placeholders (fake address, `hi@example.com`, stock photos,
+  `href="#"` buttons), not real material. Contact is a new page;
+  `/resources/` redirects to `/guides/`. About and Home had similar generic
+  filler stripped out - only the real, specific text was kept.
 - Events calendar is a grouped-by-month list, not an actual calendar grid -
   a deliberate first-pass simplification.

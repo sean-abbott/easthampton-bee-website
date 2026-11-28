@@ -4,7 +4,7 @@ title = "Home"
 [extra]
 [[extra.cta_links]]
 label = "Volunteer Mailing List"
-url = "https://gaggle.email/join/easthampton-bees-announce@gaggle.email"
+url = "https://gaggle.email/join/easthampton-bees-volunteer@gaggle.email"
 
 [[extra.cta_links]]
 label = "General Mailing List"
