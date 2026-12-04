@@ -100,25 +100,56 @@
     }
     .hero-band .site-title:hover { color: var(--hero-text); opacity: 0.85; }
 
-    nav.site-nav {
+    nav.site-nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    nav.site-nav > ul {
       display: flex;
       gap: 4px;
       flex-wrap: wrap;
       justify-content: center;
       padding: 10px 0;
     }
+    nav.site-nav li { position: relative; }
     nav.site-nav a {
       color: var(--hero-text);
       text-decoration: none;
       font-weight: 700;
       padding: 8px 14px;
       border-radius: 999px;
+      display: block;
     }
     nav.site-nav a:hover,
     nav.site-nav a:focus-visible {
       background: rgba(255, 255, 255, 0.16);
     }
     nav.site-nav a:focus-visible { outline-color: var(--hero-text); }
+    nav.site-nav ul.submenu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      z-index: 10;
+      min-width: 15rem;
+      padding: 6px;
+      background: var(--hero-bg-alt);
+      border-radius: 12px;
+    }
+    nav.site-nav ul.submenu a { border-radius: 8px; white-space: nowrap; font-weight: 600; }
+    nav.site-nav li:hover > ul.submenu,
+    nav.site-nav li:focus-within > ul.submenu { display: block; }
+    nav.site-nav ul.submenu:empty { display: none; }
+    @media (max-width: 40rem) {
+      nav.site-nav ul.submenu {
+        display: block;
+        position: static;
+        background: none;
+        padding: 0 0 0 14px;
+      }
+      nav.site-nav ul.submenu:empty { display: none; }
+    }
 
     main { padding: 32px 0 60px; }
     main :first-child { margin-top: 0; }
@@ -196,15 +227,17 @@
     <div class="container">
       <a class="site-title" href="{{ get_url(path="@/_index.md") }}">{{ config.title }}</a>
       <nav class="site-nav" aria-label="Main">
-        <a href="{{ get_url(path="@/_index.md") }}">Home</a>
-        <a href="{{ get_url(path="@/about/_index.md") }}">About</a>
-        <a href="{{ get_url(path="@/biodiversity/_index.md") }}">Biodiversity</a>
-        <a href="{{ get_url(path="@/guides/_index.md") }}">Guides</a>
-        <a href="{{ get_url(path="@/plant-safari/_index.md") }}">Plant Safari</a>
-        <a href="{{ get_url(path="@/events/_index.md") }}">Events</a>
-        <a href="{{ get_url(path="@/blog/_index.md") }}">Blog</a>
-        <a href="{{ get_url(path="@/news/_index.md") }}">News</a>
-        <a href="{{ get_url(path="@/contact/_index.md") }}">Contact</a>
+        <ul>
+          {%- for item in config.extra.menu %}{% if not item.parent %}
+          {%- if item.url is matching(pat="^http[s]?://") %}{% set href = item.url %}{% else %}{% set href = get_url(path=item.url) %}{% endif %}
+          <li><a href="{{ href }}">{{ item.name }}</a><ul class="submenu">
+            {%- for kid in config.extra.menu %}{% if kid.parent and kid.parent == item.name -%}
+            {%- if kid.url is matching(pat="^http[s]?://") %}{% set khref = kid.url %}{% else %}{% set khref = get_url(path=kid.url) %}{% endif -%}
+            <li><a href="{{ khref }}">{{ kid.name }}</a></li>
+            {%- endif %}{% endfor -%}
+          </ul></li>
+          {%- endif %}{% endfor %}
+        </ul>
       </nav>
     </div>
   </div>

@@ -6,3 +6,74 @@ build_search_index = false
 taxonomies = [
     { name = "tags", render = false },
 ]
+
+# Main nav, read in file order (templates/base.html). An entry with
+# parent = "<name of a top-level entry>" appears in that entry's dropdown.
+# `url` is a content-relative "@/path/_index.md" reference or an absolute
+# http(s):// URL.
+
+[[extra.menu]]
+name = "Home"
+url = "@/_index.md"
+
+[[extra.menu]]
+name = "About"
+url = "@/about/_index.md"
+
+[[extra.menu]]
+name = "Biodiversity"
+url = "@/biodiversity/_index.md"
+
+[[extra.menu]]
+name = "Native Plants"
+url = "@/biodiversity/native-plants.md"
+parent = "Biodiversity"
+
+[[extra.menu]]
+name = "Invasive Plants"
+url = "@/biodiversity/invasive-plants.md"
+parent = "Biodiversity"
+
+[[extra.menu]]
+name = "Insects"
+url = "@/biodiversity/insects.md"
+parent = "Biodiversity"
+
+[[extra.menu]]
+name = "Lawns"
+url = "@/biodiversity/lawns.md"
+parent = "Biodiversity"
+
+[[extra.menu]]
+name = "Guides"
+url = "@/guides/_index.md"
+
+[[extra.menu]]
+name = "Where to Buy Plants"
+url = "@/guides/where-to-buy-plants.md"
+parent = "Guides"
+
+[[extra.menu]]
+name = "How to Grow from Seed"
+url = "@/guides/how-to-grow-from-seed.md"
+parent = "Guides"
+
+[[extra.menu]]
+name = "Plant Safari"
+url = "@/plant-safari/_index.md"
+
+[[extra.menu]]
+name = "Events"
+url = "@/events/_index.md"
+
+[[extra.menu]]
+name = "Blog"
+url = "@/blog/_index.md"
+
+[[extra.menu]]
+name = "News"
+url = "@/news/_index.md"
+
+[[extra.menu]]
+name = "Contact"
+url = "@/contact/_index.md"
