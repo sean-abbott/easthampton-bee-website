@@ -15,4 +15,4 @@ This plant was brought into local ecosystems as an ornamental plant, but has a t
 
 As a result, the fauna and the fungi that might have relied on the plants that would have grown there, are left instead with dense plants that are useless to them.
 
-![Japanese knotweed before BEES volunteer removal, August 2024](https://easthamptonbees.org/wp-content/uploads/2025/09/IMG_20240831_101050878_HDR-1024x768.webp)
+![Japanese knotweed before BEES volunteer removal, August 2024](https://images.easthamptonbees.org/images/img_20240831_101050878_hdr-1024x768.webp)

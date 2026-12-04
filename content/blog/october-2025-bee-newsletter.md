@@ -31,7 +31,7 @@ As you likely know, **we meet on the second Saturday of every month for coffee a
 
 ### [Join the BEES Committee at the Library Annex for a native plant seed swap!](https://docs.google.com/forms/d/e/1FAIpQLSdVCo6b1FoUltaym3urKjJJx-K2Gj1LBSLslWvW7m_OkifY5Q/viewform)
 
-<figure class="wp-block-image size-large"><img alt="" class="wp-image-160" src="https://i0.wp.com/easthamptonbees.org/wp-content/uploads/2025/10/BEES-Seed-Swap-Header.png?fit=1024%2C256&amp;ssl=1"/></figure>
+<figure class="wp-block-image size-large"><img alt="" class="wp-image-160" src="https://images.easthamptonbees.org/images/bees-seed-swap-header.png"/></figure>
 
 <li class=""><strong>Where</strong>: Easthampton Library Annex, 52 Main Street (<a href="https://maps.app.goo.gl/eGrniPHd3aYrJ42PA">map</a>). </li>
 
@@ -49,7 +49,7 @@ A great way to share native plants is to collect seeds at the end of the growing
 
 ## **PLANT PROFILE: Calico aster *(Symphyotrichum lateriflorum)***
 
-<figure class="wp-block-image alignleft size-full is-resized"><img alt="" class="wp-image-155" src="https://easthamptonbees.org/wp-content/uploads/2025/10/image.png" style="width:298px;height:auto"/></figure>
+<figure class="wp-block-image alignleft size-full is-resized"><img alt="" class="wp-image-155" src="https://images.easthamptonbees.org/images/image.png" style="width:298px;height:auto"/></figure>
 
 Did you know that asters are a keystone species? They host over 100 species of butterflies, the most of any flowering plant (outside of trees and shrubs). Nectar is an especially important resource in the late fall, when calico asters and showy goldenrod (at left) are among the few remaining sources of nectar available. (Revisit [Robin Wall Kimmerer’s moving essay](https://wab.org/wp-content/uploads/2023/07/ASTERS-GOLDENROD.pdf)on why asters and goldenrod make a perfect pair.) While all asters provide invaluable resources to a huge range of pollinators, **Calico asters are the *only*species of aster**[**documented as a nectar source**](https://gegearlab.weebly.com/plant-list.html)**for *Bombus terricola***, one of Massachusetts’ native (and endangered) bumblebees. Calico asters are also distinctive for their exuberant mix of both yellow and purple disks on the same plant – hence the name. Beyond their ecological value, calico asters are long-lasting, versatile from sun to shade and moist to dry conditions, and their white flowers are a welcome addition to the fall garden, especially along shady understory edges.
 

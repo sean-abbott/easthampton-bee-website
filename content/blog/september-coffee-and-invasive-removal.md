@@ -14,7 +14,7 @@ Then, we headed on over to the Manhan Rail Trail, where we got stuck back in tak
 
 <figure class="wp-block-image aligncenter size-full"><img alt='A patch of ground, with an "Easthampton BEES commiteee" Pollinator Habitat in progress" sign, illustrating an area where we are cutting back japanese knotweed. 
 
-This was taken before (most) of the work had happened' class="wp-image-43" src="https://i0.wp.com/wzn.bla.mybluehost.me/wp-content/uploads/2025/09/mostly_before_20250914.jpg?fit=512%2C384&amp;ssl=1"/></figure>
+This was taken before (most) of the work had happened' class="wp-image-43" src="https://images.easthamptonbees.org/images/mostly_before_20250914.jpg"/></figure>
 
 We started with the area we worked on last month. Last month, we spent a LOT of time and effort cutting the knotweed canes down so we could bag. We decided then that IF the plants we were working on had not flowered yet, we should just cut them down ad leave them where they lay, which would give us a lot more removal for our volunteer time. We decided to run an informal experiement, where about half the work we did last time was bagged, and half we just left the knotweed canes lying.
 
@@ -29,8 +29,8 @@ Intrepid volunteer Alexis, who has been with us longer than most, also took some
 
 And here's the after!
 
-<figure class="is-style-default wp-block-image size-full is-resized" style="margin-right:var(--wp--preset--spacing--30);margin-left:var(--wp--preset--spacing--30)"><img alt="The same scene as earlier, facing east instead of west, and with much more knotweed knowed down. " class="wp-image-45" src="https://i0.wp.com/wzn.bla.mybluehost.me/wp-content/uploads/2025/09/after_1.jpg?fit=512%2C384&amp;ssl=1" style="width:431px;height:auto"/></figure>
+<figure class="is-style-default wp-block-image size-full is-resized" style="margin-right:var(--wp--preset--spacing--30);margin-left:var(--wp--preset--spacing--30)"><img alt="The same scene as earlier, facing east instead of west, and with much more knotweed knowed down. " class="wp-image-45" src="https://images.easthamptonbees.org/images/after_1.jpg" style="width:431px;height:auto"/></figure>
 
-<figure class="wp-block-image size-full"><img alt="The other side of the manhan bike path, showing where we cut a path through the knotweed to try and reach some bittersweet choking a tree. " class="wp-image-47" src="https://i0.wp.com/wzn.bla.mybluehost.me/wp-content/uploads/2025/09/after_2.jpg?fit=512%2C384&amp;ssl=1"/></figure>
+<figure class="wp-block-image size-full"><img alt="The other side of the manhan bike path, showing where we cut a path through the knotweed to try and reach some bittersweet choking a tree. " class="wp-image-47" src="https://images.easthamptonbees.org/images/after_2.jpg"/></figure>
 
 Remember, every 2nd Saturday of the Month is our Coffee and Action (or talk)...come join us! You can find calendared events on Facebook and [Hylo](https://www.hylo.com/groups/easthampton-bees/) if you need a reminder. If we've forgotten to add an event, reach out and let us know at one of those two sites!
