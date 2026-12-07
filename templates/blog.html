@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+{% block title %}{{ section.title }} - {{ config.title }}{% endblock title %}
+
+{% block content %}
+<div class="blog-layout">
+  <div class="blog-main">
+    <h1>
+      {{ section.title }}
+      <a class="rss-icon-link" href="{{ get_url(path="@/blog/_index.md") }}atom.xml" aria-label="RSS feed" title="RSS feed">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <circle cx="6.18" cy="17.82" r="2.18"/>
+          <path d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83C19.56 11.62 12.38 4.44 4 4.44z"/>
+          <path d="M4 10.1v2.83c3.94 0 7.14 3.2 7.14 7.14h2.83C13.97 14.66 9.34 10.1 4 10.1z"/>
+        </svg>
+      </a>
+    </h1>
+    {{ section.content | safe }}
+
+    {% for page in section.pages %}
+      {% if loop.index <= 3 %}
+      <article class="blog-entry">
+        <h2><a href="{{ page.permalink }}">{{ page.title }}</a></h2>
+        <p>
+          {% if page.taxonomies.tags %}<span class="post-tags">{{ page.taxonomies.tags | join(sep=", ") }}</span>{% endif %}
+          <span class="post-date">{{ page.date | date(format="%B %d, %Y") }}</span>
+        </p>
+        <div class="blog-entry-body">{{ page.content | safe }}</div>
+      </article>
+      {% endif %}
+    {% endfor %}
+  </div>
+
+  <aside class="blog-archive" aria-label="Blog archive">
+    <h2>Archive</h2>
+    <ul class="archive-tree">
+      {% set_global current_year = 0 %}
+      {% set_global current_month = 0 %}
+      {% for page in section.pages %}
+        {% if page.year != current_year %}
+          {% if current_month != 0 %}</ul></details></li>{% endif %}
+          {% if current_year != 0 %}</ul></details></li>{% endif %}
+          {% set_global current_year = page.year %}
+          {% set_global current_month = 0 %}
+          <li><details{% if loop.first %} open{% endif %}><summary>{{ page.year }}</summary><ul>
+        {% endif %}
+        {% if page.month != current_month %}
+          {% if current_month != 0 %}</ul></details></li>{% endif %}
+          {% set_global current_month = page.month %}
+          <li><details{% if loop.first %} open{% endif %}><summary>{{ page.date | date(format="%B") }}</summary><ul>
+        {% endif %}
+        <li><a href="{{ page.permalink }}">{{ page.title }}</a></li>
+      {% endfor %}
+      {% if current_month != 0 %}</ul></details></li>{% endif %}
+      {% if current_year != 0 %}</ul></details></li>{% endif %}
+    </ul>
+  </aside>
+</div>
+{% endblock content %}
