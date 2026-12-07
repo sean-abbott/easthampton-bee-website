@@ -31,6 +31,11 @@ url = "@/about/projects-and-goals.md"
 parent = "About"
 
 [[extra.menu]]
+name = "Recurring Events"
+url = "@/about/recurring-events.md"
+parent = "About"
+
+[[extra.menu]]
 name = "Biodiversity"
 url = "@/biodiversity/_index.md"
 
