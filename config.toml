@@ -21,6 +21,16 @@ name = "About"
 url = "@/about/_index.md"
 
 [[extra.menu]]
+name = "Join Us"
+url = "@/about/join-us.md"
+parent = "About"
+
+[[extra.menu]]
+name = "Projects and Goals"
+url = "@/about/projects-and-goals.md"
+parent = "About"
+
+[[extra.menu]]
 name = "Biodiversity"
 url = "@/biodiversity/_index.md"
 
@@ -69,10 +79,6 @@ url = "@/events/_index.md"
 [[extra.menu]]
 name = "Blog"
 url = "@/blog/_index.md"
-
-[[extra.menu]]
-name = "News"
-url = "@/news/_index.md"
 
 [[extra.menu]]
 name = "Contact"
